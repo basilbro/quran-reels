@@ -1,9 +1,23 @@
 {
   "_note": "English page @quransglow. The daily task posts the lowest-numbered episode with approved: true whose tag (e.g. [QE-002]) is not already in a caption on @quransglow. At most one post per run. Set approved to true only after a person has watched the video. Translation: Saheeh International (current edition), checked against Quran.com and QuranEnc.",
   "episodes": [
-    {"episode": 1, "tag": "[QE-001]", "video": "videos_en/ep001.mp4", "cover": "covers_en/ep001.jpg", "caption": "captions_en/ep001.txt",
-     "audio_name": "Surah Al-Fatihah 1-5 – Abdullah Basfar", "approved": false},
-    {"episode": 2, "tag": "[QE-002]", "video": "videos_en/ep002.mp4", "cover": "covers_en/ep002.jpg", "caption": "captions_en/ep002.txt",
-     "audio_name": "Surah Al-Fatihah 6-7 – Abdullah Basfar", "approved": false}
+    {
+      "episode": 1,
+      "tag": "[QE-001]",
+      "video": "videos_en/ep001.mp4",
+      "cover": "covers_en/ep001.jpg",
+      "caption": "captions_en/ep001.txt",
+      "audio_name": "Surah Al-Fatihah 1-5 – Abdullah Basfar",
+      "approved": true
+    },
+    {
+      "episode": 2,
+      "tag": "[QE-002]",
+      "video": "videos_en/ep002.mp4",
+      "cover": "covers_en/ep002.jpg",
+      "caption": "captions_en/ep002.txt",
+      "audio_name": "Surah Al-Fatihah 6-7 – Abdullah Basfar",
+      "approved": true
+    }
   ]
 }
